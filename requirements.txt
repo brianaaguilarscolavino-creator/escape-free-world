@@ -1,0 +1,4 @@
+# No external dependencies required for basic game
+# This file includes colorama for colored terminal output
+
+colorama==0.4.6
